@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>HTML基礎確認, BMI計算</title>
+    <!--
+        Webシステム構築基礎 第2回課題
+        田尻優斗(AAA24033)
+    -->
+</head>
+<body>
+    <h2 style="border-bottom: solid 5px blue; width: 800px;">BMI指標計算</h2>
+    <form oninput="bmi.value = Math.round(Number(weight.value) / Math.pow(Number(height.value)/100, 2) * 10) / 10">
+        <p><label>体重(kg)：<input name="weight" type="number" step="any"></label></p>
+        <p><label>身長(cm)：<input name="height" type="number" step="any"></label></p>
+        <p><label>BMI：<output name="bmi"></output></label></p>
+    </form>
+
+
+
+    <h1 style="border-bottom: solid 5px blue; width: 800px;">🌐 Phase 0-1: HTML基礎確認</h1>
+    
+    
+    <div>
+        <h2>📋 おすすめ旅行先リスト</h2>
+        <ol>
+            <li>国立国会図書館（本館）</li>
+            <li>福島第一原発周辺</li>
+            <li>札幌</li>
+            <li>富士山</li>
+        </ol>
+    </div>
+    
+    <a href="index.html">１ページ目へ</a>
+</body>
+</html>
